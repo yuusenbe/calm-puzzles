@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <title>Calm Puzzles</title>
+    <meta name="description" content="Gentle picture puzzles for young children: move the pieces into the frame to make the picture." />
+
+    <!-- Home Screen app (iPad / iPhone / Android) -->
+    <link rel="manifest" href="/calm-puzzles/manifest.json" />
+    <link rel="apple-touch-icon" href="/calm-puzzles/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/calm-puzzles/icon-192.png" />
+    <meta name="theme-color" content="#FDE4EE" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Calm Puzzles" />
+
+    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
+    <style id="expo-reset">
+      html,
+      body {
+        height: 100%;
+        background: #FDE4EE;
+      }
+      body {
+        overflow: hidden;
+        overscroll-behavior: none;
+        -webkit-user-select: none;
+        user-select: none;
+        -webkit-touch-callout: none;
+        -webkit-tap-highlight-color: transparent;
+      }
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+  <meta name="theme-color" content="#FDE4EE">
+<link rel="icon" href="/calm-puzzles/favicon.ico"/></head>
+
+  <body>
+    <noscript> You need to enable JavaScript to run this app. </noscript>
+    <div id="root"></div>
+    <script>
+      // Keeps the app working offline after the first visit.
+      if ('serviceWorker' in navigator && location.hostname !== 'localhost') {
+        window.addEventListener('load', function () {
+          navigator.serviceWorker
+            .register('/calm-puzzles/sw.js', { scope: '/calm-puzzles/', updateViaCache: 'none' })
+            .then(function (reg) { reg.update(); })
+            .catch(function () {});
+        });
+        // When a new version takes over, reload once so it is used straight away.
+        var hadOld = !!navigator.serviceWorker.controller, reloaded = false;
+        navigator.serviceWorker.addEventListener('controllerchange', function () {
+          if (!hadOld || reloaded) return;
+          reloaded = true;
+          location.reload();
+        });
+      }
+    </script>
+  <script src="/calm-puzzles/_expo/static/js/web/__expo-metro-runtime-a75cbb0a3bb0b930e7b6db73a09a7b53.js" defer></script><script src="/calm-puzzles/_expo/static/js/web/__common-cdd46ecb515af3b68a761d210f9811be.js" defer></script><script src="/calm-puzzles/_expo/static/js/web/entry-2cfd8930de552e4e4eb4191629a02770.js" defer></script>
+</body>
+</html>
